@@ -11,7 +11,6 @@
 <rect width="1600" height="520" rx="26" fill="url(#bg)"/><rect width="1600" height="520" rx="26" fill="url(#grid)"/>
 <circle cx="1390" cy="90" r="180" fill="#56C9E8" opacity=".10"/>
 <path d="M0 430C250 370 460 480 730 420S1240 360 1600 425" fill="none" stroke="#B8D9EA" stroke-width="2"/>
-<g transform="translate(78 92)"><rect width="76" height="76" rx="22" fill="#102B46"/><path d="M18 20H58V30H29V40H53V50H29V60H58V68H18Z" fill="#FFFFFF"/><path d="M42 20H62V30H56V68H46V30H42Z" fill="#43D3E8"/><circle cx="62" cy="14" r="5" fill="#2CCB9A"/></g>
 <g font-family="Inter,Segoe UI,Arial,sans-serif">
  <text x="78" y="225" fill="#102B46" font-size="58" font-weight="800" letter-spacing="-2">TAXI PRICE</text>
  <text x="78" y="290" fill="#102B46" font-size="58" font-weight="800" letter-spacing="-2">PREDICTION</text>
