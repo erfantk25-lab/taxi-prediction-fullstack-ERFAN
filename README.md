@@ -22,7 +22,7 @@ A full-stack machine-learning application that estimates taxi fares from trip de
 
 ## Quick navigation
 
-[Project overview](#project-overview) · [Architecture](#architecture) · [Model](#model-training-and-evaluation) · [Setup](#setup) · [Run](#run-the-application) · [API](#api-reference) · [Engineering](#engineering-notes)
+[Project overview](#project-overview) · [Architecture](#architecture) · [Product preview](#product-preview) · [Model](#model-training-and-evaluation) · [Setup](#setup) · [Run](#run-the-application) · [API](#api-reference) · [Demo guide](docs/DEMO.md)
 
 ## Project overview
 
@@ -226,9 +226,23 @@ python -m pytest -q
 
 The frontend API address can be overridden with the `TAXI_API_URL` environment variable. The default is `http://127.0.0.1:8000/predict`.
 
-## Screenshots
+## Product preview
 
-Application and API documentation screenshots are maintained in the [screenshots directory](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN/tree/main/screenshots).
+> **Visual previews, not live-session screenshots.** These refreshed illustrations communicate the intended dashboard layout and user journey. Capture real screenshots from a running app before presenting them as production evidence.
+
+<div align="center">
+  <img src="screenshots/dashboard-preview.svg" width="100%" alt="Illustrative preview of the refreshed Taxi Price Prediction dashboard"/>
+  <br/>
+  <strong>Dashboard preview · Trip form, route map and summary</strong>
+</div>
+
+<div align="center">
+  <img src="screenshots/product-walkthrough.svg" width="100%" alt="Three-step illustrative walkthrough of the taxi fare estimation flow"/>
+  <br/>
+  <strong>Product walkthrough · Enter trip, preview route, review estimate</strong>
+</div>
+
+For real application/API captures and setup instructions, see the [demo guide](docs/DEMO.md).
 
 <details>
 <summary><strong>Repository structure</strong></summary>
