@@ -3,7 +3,7 @@
 # Taxi Price Prediction
 ### Full-Stack Machine Learning · Interactive Route-Based Fare Estimation
 
-<img src="assets/erfan-taxi-price-prediction-banner-v2.svg" alt="Erfan Taxi Price Prediction project banner" width="100%"/>
+<img src="assets/taxi-price-prediction-banner.svg" alt="Taxi Price Prediction — full-stack machine learning banner" width="100%"/>
 
 [![CI](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
