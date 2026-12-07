@@ -18,6 +18,14 @@
 
 A full-stack machine-learning application that estimates taxi fares from trip details and real driving routes. Users enter a pickup and destination address, the frontend retrieves route information, and a trained regression pipeline predicts the fare through a FastAPI service.
 
+## Watch the app estimate a fare
+
+![Recorded Streamlit demo: an example trip to Avicii Arena returns 21.15 SEK from the model](assets/taxi-model-demo.gif)
+
+The recording uses the real Streamlit app, FastAPI endpoint and trained scikit-learn model. The Stockholm route inputs are fixed for the recording; no live OpenRouteService lookup is performed. The model returned **21.15 SEK** for this example. This is an app prediction, not a quoted taxi fare.
+
+[Run the app locally](docs/DEMO.md) · [See the API example](#verify-the-backend)
+
 ---
 
 ## Quick navigation
@@ -242,7 +250,7 @@ The frontend API address can be overridden with the `TAXI_API_URL` environment v
   <strong>Product walkthrough · Enter trip, preview route, review estimate</strong>
 </div>
 
-For real application/API captures and setup instructions, see the [demo guide](docs/DEMO.md).
+For a recording of the running app, see [Watch the app estimate a fare](#watch-the-app-estimate-a-fare). For setup instructions, see the [demo guide](docs/DEMO.md).
 
 <details>
 <summary><strong>Repository structure</strong></summary>
