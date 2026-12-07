@@ -20,7 +20,9 @@ A full-stack machine-learning application that estimates taxi fares from trip de
 
 ## Watch the app estimate a fare
 
-![Recorded Streamlit demo: an example trip to Avicii Arena returns 21.15 SEK from the model](assets/taxi-model-demo.gif)
+![Recorded Streamlit demo: an example trip to Avicii Arena returns 21.15 SEK from the model](assets/taxi-model-demo-mobile.gif)
+
+[Watch the full dashboard recording](assets/taxi-model-demo.gif)
 
 The recording uses the real Streamlit app, FastAPI endpoint and trained scikit-learn model. The Stockholm route inputs are fixed for the recording; no live OpenRouteService lookup is performed. The model returned **21.15 SEK** for this example. This is an app prediction, not a quoted taxi fare.
 
