@@ -535,10 +535,10 @@ st.markdown(
 )
 
 
-def format_sek(value: float) -> str:
-    """Format a monetary value using Swedish number formatting."""
-    formatted = f"{value:,.2f}".replace(",", " ").replace(".", ",")
-    return f"{formatted} SEK"
+def format_usd(value: float) -> str:
+    """Format a monetary value using USD, the currency of the synthetic training dataset."""
+    formatted = f"{value:,.2f}"
+    return f"{formatted} USD"
 
 
 def metric_card(
@@ -673,7 +673,7 @@ with left_col:
                 )
             with base_fare_col:
                 base_fare = st.number_input(
-                    "Base fare (SEK)",
+                    "Base fare (USD)",
                     min_value=0.0,
                     value=50.0,
                     step=1.0,
@@ -683,7 +683,7 @@ with left_col:
             km_col, minute_col = st.columns(2)
             with km_col:
                 per_km_rate = st.number_input(
-                    "Price per km (SEK)",
+                    "Price per km (USD)",
                     min_value=0.0,
                     value=18.0,
                     step=0.1,
@@ -691,7 +691,7 @@ with left_col:
                 )
             with minute_col:
                 per_minute_rate = st.number_input(
-                    "Price per minute (SEK)",
+                    "Price per minute (USD)",
                     min_value=0.0,
                     value=7.0,
                     step=0.1,
@@ -926,7 +926,7 @@ with right_col:
                     ),
                     metric_card(
                         "Estimated fare",
-                        format_sek(result["price"]),
+                        format_usd(result["price"]),
                         "Machine-learning estimate",
                         "✦",
                         featured=True,
@@ -936,7 +936,7 @@ with right_col:
             st.markdown(
                 '<p class="summary-label">YOUR TRIP SUMMARY</p>'
                 f'<div class="metrics-grid">{cards}</div>'
-                '<p class="estimate-disclaimer">Indicative estimate only. Actual fares may vary depending on traffic, waiting time and provider pricing.</p>',
+                '<p class="estimate-disclaimer">Educational prediction from synthetic data, shown in USD. Not a real-world taxi quote.</p>',
                 unsafe_allow_html=True,
             )
         else:

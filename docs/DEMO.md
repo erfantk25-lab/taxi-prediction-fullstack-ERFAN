@@ -54,7 +54,7 @@ The frontend uses http://127.0.0.1:8000/predict by default. To use a separately 
 
 ## 5. Try a trip
 
-Enter a pickup and destination, review the fare inputs, and select **Estimate my fare**. The app geocodes both addresses, requests a driving route, sends route features to FastAPI, and displays the model's estimated fare with the route map.
+Enter a pickup and destination, review the fare inputs, and select **Estimate my fare**. The app geocodes both addresses, requests a driving route, sends route features to FastAPI, and displays the model's estimated fare with the route map. The model was trained on synthetic fares in USD and does not provide real-world Stockholm fares.
 
 ## Hosting a public demo
 

@@ -20,11 +20,11 @@ A full-stack machine-learning application that estimates taxi fares from trip de
 
 ## Watch the app estimate a fare
 
-![Recorded Streamlit demo: an example trip to Avicii Arena returns 21.15 SEK from the model](assets/taxi-model-demo-mobile.gif)
+![Recorded Streamlit demo: an example trip to Avicii Arena returns 21.15 USD from the model](assets/taxi-model-demo-mobile.gif)
 
 [Watch the full dashboard recording](assets/taxi-model-demo.gif)
 
-The recording uses the real Streamlit app, FastAPI endpoint and trained scikit-learn model. The Stockholm route inputs are fixed for the recording; no live OpenRouteService lookup is performed. The model returned **21.15 SEK** for this example. This is an app prediction, not a quoted taxi fare.
+The recording uses the real Streamlit app, FastAPI endpoint and trained scikit-learn model. The Stockholm route inputs are fixed for the recording; no live OpenRouteService lookup is performed. The model returned **21.15 USD** for this example. The model was trained on [synthetic taxi fares documented in USD](https://astamm.github.io/data-science-with-r/Evaluations/2024_2025/03_Final_Exam/FinalExam_20250116.html#a-data-set-on-taxi-prices); it was not trained on Stockholm taxi prices. The Stockholm locations are an example of the interface, not a local fare quote.
 
 [Run the app locally](docs/DEMO.md) · [See the API example](#verify-the-backend)
 
@@ -222,7 +222,7 @@ Interactive API documentation: [http://127.0.0.1:8000/docs](http://127.0.0.1:800
 }
 ```
 
-The response contains a `predicted_price` value in SEK. The result depends on the trained model artifact.
+The response contains a `predicted_price` value in USD. The result depends on the trained model artifact.
 
 ## Automated checks
 

@@ -29,14 +29,14 @@ button{margin-top:20px;width:100%;border:0;border-radius:11px;padding:14px;backg
 <label for="destination">Destination</label><input id="destination" value="Avicii Arena, Stockholm">
 <label for="distance">Example distance (km)</label><input id="distance" type="number" min="0.1" max="200" step="0.1" value="9.5">
 <label for="duration">Example duration (minutes)</label><input id="duration" type="number" min="1" max="300" step="1" value="13">
-<label for="base">Base fare (SEK)</label><input id="base" type="number" min="0" step="1" value="50">
-<label for="km">Price per km (SEK)</label><input id="km" type="number" min="0" step=".5" value="18">
-<label for="minute">Price per minute (SEK)</label><input id="minute" type="number" min="0" step=".5" value="7">
+<label for="base">Base fare (USD)</label><input id="base" type="number" min="0" step="1" value="50">
+<label for="km">Price per km (USD)</label><input id="km" type="number" min="0" step=".5" value="18">
+<label for="minute">Price per minute (USD)</label><input id="minute" type="number" min="0" step=".5" value="7">
 <button id="estimate" type="button">UPDATE SAMPLE ESTIMATE →</button></div>
 <div class="panel"><h2>Your journey</h2><p class="sub">Illustrative Stockholm route preview</p>
 <div class="map" role="img" aria-label="Stylized illustrative route map between pickup and destination"><div class="water"></div><div class="route"></div><div class="pin start"></div><div class="pin end"></div><div class="maplabel startlabel">PICKUP</div><div class="maplabel endlabel">DESTINATION</div></div>
 <div class="stats"><div class="stat"><small>DISTANCE</small><strong id="outDistance">9.5 km</strong></div><div class="stat"><small>TRAVEL TIME</small><strong id="outDuration">13 min</strong></div><div class="stat"><small>PASSENGERS</small><strong>1</strong></div></div>
-<div class="fare"><small>ILLUSTRATIVE FARE FORMULA · NOT ML OUTPUT</small><strong id="outFare">SEK 312.50</strong></div>
+<div class="fare"><small>ILLUSTRATIVE FARE FORMULA · NOT ML OUTPUT</small><strong id="outFare">USD 312.50</strong></div>
 <p class="notice"><b>Demo limitation:</b> the public preview is interactive, but its route graphic and fare calculation are illustrative only. The actual project uses OpenRouteService and a FastAPI/scikit-learn model when run with the required services and credentials.</p></div></section>
 <footer class="foot">TAXI PRICE PREDICTION · STREAMLIT + FASTAPI + SCIKIT-LEARN · STATIC PRODUCT PREVIEW</footer>
 </main><script>
@@ -44,7 +44,7 @@ const byId=id=>document.getElementById(id);
 function update(){
  const d=Math.max(0,Number(byId("distance").value)||0),t=Math.max(0,Number(byId("duration").value)||0),b=Math.max(0,Number(byId("base").value)||0),k=Math.max(0,Number(byId("km").value)||0),m=Math.max(0,Number(byId("minute").value)||0);
  byId("outDistance").textContent=d.toFixed(1)+" km";byId("outDuration").textContent=Math.round(t)+" min";
- byId("outFare").textContent="SEK "+(b+d*k+t*m).toLocaleString("en-SE",{minimumFractionDigits:2,maximumFractionDigits:2});
+ byId("outFare").textContent="USD "+(b+d*k+t*m).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
 }
 byId("estimate").addEventListener("click",update);
 ["distance","duration","base","km","minute"].forEach(id=>byId(id).addEventListener("change",update));
