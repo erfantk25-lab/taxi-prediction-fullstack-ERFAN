@@ -3,16 +3,16 @@
 # Taxi Price Prediction
 ### Full-Stack Machine Learning · Interactive Route-Based Fare Estimation
 
-<img src="assets/taxi-price-prediction-banner.svg?v=2" alt="Taxi Price Prediction — full-stack machine learning banner" width="100%"/>
+<img src="assets/taxi-price-prediction-banner.svg?v=395a86" alt="Taxi Price Prediction — full-stack machine learning banner" width="100%"/>
 
 [![CI](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![License](https://img.shields.io/badge/Project-Portfolio-64748b)
+![Python](https://img.shields.io/badge/Python-3.13-395A86?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/API-FastAPI-395A86?logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/UI-Streamlit-395A86?logo=streamlit&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/ML-scikit--learn-395A86?logo=scikitlearn&logoColor=white)
+![Portfolio project](https://img.shields.io/badge/Project-Portfolio-395A86)
 
-**Individual portfolio project** · Machine Learning · REST API · Interactive application
+**[Watch the recorded demo](#watch-the-app-estimate-a-fare)** · [See the architecture](#architecture) · [Run locally](docs/DEMO.md)
 
 </div>
 
@@ -20,7 +20,9 @@ A full-stack machine-learning application that estimates taxi fares from trip de
 
 ## Watch the app estimate a fare
 
-![Recorded Streamlit demo: an example trip to Avicii Arena returns 21.15 USD from the model](assets/taxi-model-demo-mobile.gif)
+<p align="center">
+  <img src="assets/taxi-model-demo-mobile.gif" width="640" alt="Recorded Streamlit demo: an example trip to Avicii Arena returns 21.15 USD from the model">
+</p>
 
 [Watch the full dashboard recording](assets/taxi-model-demo.gif)
 
@@ -53,7 +55,7 @@ The application combines geocoding, route calculation, model inference, and an i
 ## Architecture
 
 <div align="center">
-<img src="assets/taxi-architecture.svg" width="100%" alt="Architecture diagram showing Streamlit, OpenRouteService, FastAPI, scikit-learn and predicted taxi fare"/>
+<img src="assets/taxi-architecture.svg?v=395a86" width="100%" alt="Architecture diagram showing Streamlit, OpenRouteService, FastAPI, scikit-learn and predicted taxi fare"/>
 <sub><em>End-to-end flow: address input → route features → API inference → predicted fare.</em></sub>
 </div>
 
@@ -98,13 +100,13 @@ These are historical notebook results, not a claim that the current training scr
 
 <div align="center">
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)](https://numpy.org/)
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Python](https://img.shields.io/badge/Python-395A86?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-395A86?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-395A86?style=flat&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-395A86?style=flat&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-395A86?style=flat&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-395A86?style=flat&logo=numpy&logoColor=white)](https://numpy.org/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-395A86?style=flat&logo=githubactions&logoColor=white)](https://github.com/features/actions)
 
 </div>
 
