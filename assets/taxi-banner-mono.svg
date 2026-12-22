@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-labelledby="t d">
+<title id="t">Taxi Price Prediction</title><desc id="d">From a route to an estimated fare</desc>
+<rect x="1" y="1" width="958" height="250" rx="22" fill="#fff" stroke="#111" stroke-width="2"/>
+<path d="M39 61h26" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+<g fill="#111" font-family="Open Sans, Arial, sans-serif">
+<text x="79" y="68" font-size="21" font-weight="700" letter-spacing="2">INDIVIDUAL PROJECT</text>
+<text x="39" y="133" font-size="50" font-weight="700" letter-spacing="-1.7">Taxi Price Prediction</text>
+<text x="40" y="176" font-size="27">From a route to an estimated fare</text>
+<text x="40" y="218" font-size="20" font-weight="700">Streamlit · FastAPI · scikit-learn</text>
+</g>
+<rect x="743" y="40" width="176" height="172" rx="16" fill="#fafafa" stroke="#111" stroke-width="2"/>
+<g transform="translate(765 64)" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M23 56l10-25a8 8 0 0 1 7-5h48a8 8 0 0 1 7 5l10 25M53 26l4-11h14l4 11"/><rect x="17" y="56" width="94" height="31" rx="8"/><path d="M24 87v12h14V87m52 0v12h14V87M29 70h13m44 0h13M55 71h18"/></g>
+</svg>
