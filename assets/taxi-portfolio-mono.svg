@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="144" viewBox="0 0 480 144" role="img" aria-labelledby="title">
+  <title id="title">Taxi</title>
+  <rect width="480" height="144" fill="#fafafa"/>
+  <g transform="translate(182 20)" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 51l9-21a8 8 0 0 1 7-5h34a8 8 0 0 1 7 5l9 21M47 25l4-9h14l4 9"/><rect x="18" y="51" width="80" height="28" rx="8"/><path d="M26 79v10h12V79m40 0v10h12V79M29 64h12m34 0h12M49 73h18"/>
+  </g>
+</svg>
