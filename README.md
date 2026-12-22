@@ -1,7 +1,7 @@
 <div align="center">
 
 # Taxi Price Prediction
-<img src="assets/taxi-banner-mono.svg" alt="Taxi Price Prediction — full-stack machine learning banner" width="100%"/>
+<img src="assets/taxi-banner-mono.svg?v=2" alt="Taxi Price Prediction — full-stack machine learning banner" width="100%"/>
 
 [![CI](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.13-303030?logo=python&logoColor=white)
@@ -53,7 +53,7 @@ The application combines geocoding, route calculation, model inference, and an i
 ## Architecture
 
 <div align="center">
-<img src="assets/taxi-architecture-mono.svg" width="100%" alt="Architecture diagram showing Streamlit, OpenRouteService, FastAPI, scikit-learn and predicted taxi fare"/>
+<img src="assets/taxi-architecture-mono.svg?v=2" width="100%" alt="Architecture diagram showing Streamlit, OpenRouteService, FastAPI, scikit-learn and predicted taxi fare"/>
 <sub><em>End-to-end flow: address input → route features → API inference → predicted fare.</em></sub>
 </div>
 
