@@ -1,7 +1,7 @@
 <div align="center">
 
 # Taxi Price Prediction
-<img src="assets/taxi-banner-mono.svg?v=2" alt="Taxi Price Prediction — full-stack machine learning banner" width="100%"/>
+<img src="assets/taxi-banner-mono.svg?v=3" alt="Taxi Price Prediction — full-stack machine learning banner" width="100%"/>
 
 [![CI](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/erfantk25-lab/taxi-prediction-fullstack-ERFAN/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.13-303030?logo=python&logoColor=white)
